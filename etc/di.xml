@@ -297,12 +297,6 @@
         </arguments>
     </type>
 
-    <type name="\Billink\Billink\Gateway\Validator\OrderDataValidator">
-        <arguments>
-            <argument name="logger" xsi:type="object">BillinkLogger</argument>
-        </arguments>
-    </type>
-
     <!-- Midpage configurations -->
 
     <type name="Billink\Billink\Gateway\Config\MidpageConfig">
