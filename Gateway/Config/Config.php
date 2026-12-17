@@ -26,7 +26,6 @@ class Config extends BasePaymentConfig
     public const FIELD_IS_ALTERNATE_DELIVERY_ADDRESS_ALLOWED = 'is_alternate_delivery_address_allowed';
     public const FIELD_ALLOW_SPECIFIC = 'allowspecific';
     public const FIELD_SPECIFIC_COUNTRY = 'specificcountry';
-    public const FIELD_IS_TOTALCHECK_ACTIVE = 'is_totalcheck_active';
     public const FIELD_IS_INVOICE_EMAIL_ENABLED = 'is_invoice_email_enabled';
     public const FIELD_USED_WORKFLOW = 'use_workflow';
 
@@ -128,11 +127,6 @@ class Config extends BasePaymentConfig
     public function getSpecificCountry(): string
     {
         return (string) $this->getValue(self::FIELD_SPECIFIC_COUNTRY);
-    }
-
-    public function getIsTotalcheckActive(): bool
-    {
-        return (bool) $this->getValue(self::FIELD_IS_TOTALCHECK_ACTIVE);
     }
 
     public function getIsInvoiceEmailEnabled(?int $storeId = null): bool
